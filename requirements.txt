@@ -1,4 +1,4 @@
-markdown==3.11.3
+markdown==3.11.4
 Pillow==13.0.0
 python-decouple==3.8
 Requests==2.34.2
